@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MED WEAR — Tenues de Bloc</title>
+
+    <meta name="description"
+          content="MED WEAR — Tenues de bloc médicales professionnelles.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="container nav-container">
+
+        <a href="#home" class="logo" data-nav="home">
+            <span class="logo-mark"></span>
+            MED WEAR
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home" data-nav="home"
+               data-i18n="nav.home" class="active">
+                Accueil
+            </a>
+
+            <a href="#products" data-nav="products"
+               data-i18n="nav.products">
+                Produits
+            </a>
+
+            <a href="#delivery" data-nav="delivery"
+               data-i18n="nav.delivery">
+                Livraison
+            </a>
+
+            <a href="#contact" data-nav="contact"
+               data-i18n="nav.contact">
+                Contact
+            </a>
+
+            <a href="#cart" data-nav="cart"
+               data-i18n="nav.cart">
+                Panier
+            </a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <div class="lang-switch">
+                <button type="button"
+                        data-lang="fr"
+                        class="active">
+                    FR
+                </button>
+
+                <button type="button"
+                        data-lang="ar">
+                    AR
+                </button>
+            </div>
+
+            <button type="button"
+                    id="themeToggle"
+                    class="theme-toggle"
+                    aria-label="Mode sombre">
+
+                <span class="theme-icon">☾</span>
+
+                <span class="theme-label"
+                      data-i18n="theme.dark">
+                    Mode sombre
+                </span>
+
+            </button>
+
+            <a href="#cart"
+               data-nav="cart"
+               class="cart-button">
+
+                <span>🛒</span>
+
+                <span data-i18n="nav.cart">
+                    Panier
+                </span>
+
+                <span id="cartCount"
+                      class="cart-count">
+                    0
+                </span>
+
+            </a>
+
+            <button type="button"
+                    class="hamburger"
+                    id="hamburger"
+                    aria-label="Menu">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+    </div>
+
+    <div class="mobile-panel" id="mobilePanel">
+
+        <a href="#home"
+           data-nav="home"
+           data-i18n="nav.home">
+            Accueil
+        </a>
+
+        <a href="#products"
+           data-nav="products"
+           data-i18n="nav.products">
+            Produits
+        </a>
+
+        <a href="#delivery"
+           data-nav="delivery"
+           data-i18n="nav.delivery">
+            Livraison
+        </a>
+
+        <a href="#contact"
+           data-nav="contact"
+           data-i18n="nav.contact">
+            Contact
+        </a>
+
+        <a href="#cart"
+           data-nav="cart"
+           data-i18n="nav.cart">
+            Panier
+        </a>
+
+        <button type="button"
+                id="themeToggleMobile"
+                class="mobile-theme">
+
+            <span class="theme-icon">☾</span>
+
+            <span class="theme-label"
+                  data-i18n="theme.dark">
+                Mode sombre
+            </span>
+
+        </button>
+
+    </div>
+</header>
+
+
+<main>
+
+<!-- =====================================================
+     HOME
+===================================================== -->
+
+<section id="page-home" class="page active">
+
+    <section class="hero">
+
+        <div class="container hero-grid">
+
+            <div class="hero-content reveal">
+
+                <span class="eyebrow"
+                      data-i18n="hero.eyebrow">
+                    Tenues de bloc — collection 01
+                </span>
+
+                <h1>
+                    <span data-i18n="hero.title">
+                        Habiller la précision
+                    </span>
+
+                    <em data-i18n="hero.titleEm">
+                        du bloc opératoire
+                    </em>
+                </h1>
+
+                <p class="hero-lead"
+                   data-i18n="hero.lead">
+
+                    MED WEAR conçoit des tenues médicales pensées
+                    pour de longues heures de garde :
+                    tissu respirant, coupe nette,
+                    finitions qui tiennent la distance.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#products"
+                       data-nav="products"
+                       class="btn btn-primary">
+
+                        <span data-i18n="hero.cta">
+                            Acheter maintenant
+                        </span>
+
+                        <span>→</span>
+
+                    </a>
+
+                    <a href="#products"
+                       data-nav="products"
+                       class="btn btn-secondary"
+                       data-i18n="hero.ctaSecondary">
+
+                        Voir les modèles
+
+                    </a>
+
+                </div>
+
+                <div class="hero-meta">
+
+                    <div>
+                        <strong>02</strong>
+                        <span data-i18n="hero.meta1">
+                            Coloris disponibles
+                        </span>
+                    </div>
+
+                    <div>
+                        <strong>05</strong>
+                        <span data-i18n="hero.meta2">
+                            Gamme de tailles
+                        </span>
+                    </div>
+
+                    <div>
+                        <strong>58</strong>
+                        <span data-i18n="hero.meta3">
+                            Wilayas
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 HERO IMAGE
+
+                 The image is in the same folder as index.html.
+
+                 We try .jpeg first, then .jpg automatically.
+            ================================================== -->
+
+            <div class="hero-product reveal"
+                 data-media-key="hero_product">
+
+                <div class="hero-product-bg"></div>
+
+                <span class="hero-label">
+                    MED WEAR
+                </span>
+
+                <img
+                    id="heroProductImage"
+                    src="./medwear-green.jpeg"
+                    alt="Tenue de bloc MED WEAR"
+                    class="hero-product-image real-photo"
+                    onerror="this.onerror=null;this.src='./medwear-green.jpg';"
+                >
+
+                <div class="hero-product-info">
+
+                    <span>
+                        COLLECTION 01
+                    </span>
+
+                    <strong>
+                        MEDICAL SCRUB
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURE STRIP -->
+
+    <div class="feature-strip">
+
+        <div class="feature"
+             data-i18n="strip.1">
+            Tissu technique anti-taches
+        </div>
+
+        <div class="feature"
+             data-i18n="strip.2">
+            Coupe unisexe
+        </div>
+
+        <div class="feature"
+             data-i18n="strip.3">
+            Lavage 90° résistant
+        </div>
+
+        <div class="feature"
+             data-i18n="strip.4">
+            Livraison nationale — DZ
+        </div>
+
+    </div>
+
+
+    <!-- PRODUCTS -->
+
+    <section class="section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow"
+                          data-i18n="home.prodEyebrow">
+                        La collection
+                    </span>
+
+                    <h2 data-i18n="home.prodTitle">
+                        Deux teintes, une exigence
+                    </h2>
+
+                </div>
+
+                <p data-i18n="home.prodLead">
+
+                    Chaque tenue est cousue pour résister
+                    au rythme du bloc :
+                    mobilité totale, poche poitrine renforcée,
+                    col en V ergonomique.
+
+                </p>
+
+            </div>
+
+            <div id="productGrid"
+                 class="product-grid">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BUNDLE -->
+
+    <section class="bundle-section">
+
+        <div class="container">
+
+            <div class="bundle-card">
+
+                <div class="bundle-content">
+
+                    <span class="eyebrow"
+                          data-i18n="bundle.eyebrow">
+                        Offre MED WEAR
+                    </span>
+
+                    <h2 data-i18n="bundle.title">
+                        2 tenues achetées = la 3e offerte
+                    </h2>
+
+                    <p data-i18n="bundle.text">
+
+                        Mélangez le vert et le bleu,
+                        choisissez vos tailles.
+                        La remise s'applique automatiquement
+                        au panier.
+
+                    </p>
+
+                    <a href="#products"
+                       data-nav="products"
+                       class="btn btn-light"
+                       data-i18n="bundle.cta">
+
+                        Profiter de l'offre
+
+                    </a>
+
+                </div>
+
+
+                <div class="bundle-visual">
+
+    <div class="mini-product green media-frame"
+         data-id="green">
+
+        <img
+            src="./medwear-green.jpeg"
+            alt="Tenue verte"
+            style="
+                display:block;
+                width:100%;
+                height:100%;
+                object-fit:contain;
+                opacity:1;
+                visibility:visible;
+            "
+        >
+
+    </div>
+
+    <div class="plus">+</div>
+
+    <div class="mini-product blue media-frame"
+         data-id="blue">
+
+        <img
+            src="./medwear-blue.jpeg"
+            alt="Tenue bleue"
+            style="
+                display:block;
+                width:100%;
+                height:100%;
+                object-fit:contain;
+                opacity:1;
+                visibility:visible;
+            "
+        >
+
+    </div>
+
+    <div class="plus">+</div>
+
+    <div class="free-card">
+        <span>01</span>
+        <strong>FREE</strong>
+    </div>
+
+</div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="section about-section">
+
+        <div class="container about-grid">
+
+            <div>
+
+                <span class="eyebrow"
+                      data-i18n="about.eyebrow">
+                    La marque
+                </span>
+
+                <h2 data-i18n="about.title">
+                    MED WEAR
+                </h2>
+
+                <p class="large-text"
+                   data-i18n="about.lead">
+
+                    Née de l'exigence du terrain médical,
+                    MED WEAR conçoit des tenues de bloc
+                    pensées avec des professionnels de santé.
+
+                </p>
+
+            </div>
+
+
+            <div class="about-points">
+
+                <div class="about-point">
+
+                    <span class="point-number">
+                        01
+                    </span>
+
+                    <div>
+
+                        <h3 data-i18n="about.p1t">
+                            Conçu avec le corps médical
+                        </h3>
+
+                        <p data-i18n="about.p1d">
+                            Chaque détail est pensé
+                            pour le travail quotidien.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-point">
+
+                    <span class="point-number">
+                        02
+                    </span>
+
+                    <div>
+
+                        <h3 data-i18n="about.p2t">
+                            Tissu technique
+                        </h3>
+
+                        <p data-i18n="about.p2d">
+                            Matière respirante et résistante.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-point">
+
+                    <span class="point-number">
+                        03
+                    </span>
+
+                    <div>
+
+                        <h3 data-i18n="about.p3t">
+                            Livré en Algérie
+                        </h3>
+
+                        <p data-i18n="about.p3d">
+                            Expédition suivie dans les 58 wilayas.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</section>
+
+
+<!-- =====================================================
+     PRODUCTS PAGE
+===================================================== -->
+
+<section id="page-products" class="page">
+
+    <div class="page-header">
+
+        <div class="container">
+
+            <span class="eyebrow"
+                  data-i18n="products.eyebrow">
+                Catalogue
+            </span>
+
+            <h1 data-i18n="products.title">
+                Nos tenues de bloc
+            </h1>
+
+            <p data-i18n="products.lead">
+
+                Sélectionnez une taille,
+                ajoutez au panier —
+                livraison suivie sur toute l'Algérie.
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <section class="section">
+
+        <div class="container">
+
+            <div id="productGridProducts"
+                 class="product-grid">
+            </div>
+
+        </div>
+
+    </section>
+
+</section>
+
+
+<!-- =====================================================
+     CART
+===================================================== -->
+
+<section id="page-cart" class="page">
+
+    <div class="page-header">
+
+        <div class="container">
+
+            <span class="eyebrow"
+                  data-i18n="cart.eyebrow">
+                Votre commande
+            </span>
+
+            <h1 data-i18n="cart.title">
+                Panier
+            </h1>
+
+        </div>
+
+    </div>
+
+
+    <section class="section">
+
+        <div class="container cart-layout">
+
+            <div>
+
+                <div id="emptyCart"
+                     class="empty-cart">
+
+                    <div class="empty-icon">
+                        🛒
+                    </div>
+
+                    <h2 data-i18n="cart.empty">
+                        Votre panier est vide pour le moment.
+                    </h2>
+
+                    <a href="#products"
+                       data-nav="products"
+                       class="btn btn-primary"
+                       data-i18n="cart.emptyCta">
+
+                        Découvrir les tenues
+
+                    </a>
+
+                </div>
+
+
+                <div id="cartItems"
+                     class="cart-items">
+                </div>
+
+
+                <form id="checkoutForm"
+                      class="contact-form checkout-form">
+
+                    <span class="eyebrow"
+                          data-i18n="checkout.title">
+
+                        Vos informations de livraison
+
+                    </span>
+
+
+                    <div class="field-row">
+
+                        <div class="field">
+
+                            <label data-i18n="checkout.nom">
+                                Nom
+                            </label>
+
+                            <input type="text"
+                                   id="checkoutNom"
+                                   required>
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label data-i18n="checkout.prenom">
+                                Prénom
+                            </label>
+
+                            <input type="text"
+                                   id="checkoutPrenom"
+                                   required>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="field-row">
+
+                        <div class="field">
+
+                            <label data-i18n="checkout.telephone">
+                                Téléphone
+                            </label>
+
+                            <input type="tel"
+                                   id="checkoutTelephone"
+                                   placeholder="0555 12 34 56"
+                                   required>
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label data-i18n="checkout.wilaya">
+                                Wilaya
+                            </label>
+
+                            <select id="checkoutWilaya"
+                                    required>
+
+                                <option value=""
+                                        data-i18n="checkout.wilayaPh">
+
+                                    Choisissez votre wilaya
+
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="field-row">
+
+                        <div class="field">
+
+                            <label data-i18n="checkout.commune">
+                                Commune
+                            </label>
+
+                            <input type="text"
+                                   id="checkoutCommune">
+
+                        </div>
+
+
+                        <div class="field">
+
+                            <label data-i18n="checkout.adresse">
+                                Adresse (optionnel)
+                            </label>
+
+                            <input type="text"
+                                   id="checkoutAdresse">
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- SUMMARY -->
+
+            <aside id="summaryCard"
+                   class="summary-card">
+
+                <span class="eyebrow"
+                      data-i18n="cart.summary">
+
+                    Résumé de la commande
+
+                </span>
+
+
+                <div class="summary-row">
+
+                    <span data-i18n="cart.subtotal">
+                        Sous-total
+                    </span>
+
+                    <strong id="sumSubtotal">
+                        0 DA
+                    </strong>
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span data-i18n="cart.delivery">
+                        Frais de livraison
+                    </span>
+
+                    <strong id="sumDelivery">
+                        0 DA
+                    </strong>
+
+                </div>
+
+
+                <div id="bundleDiscountRow"
+                     class="summary-row discount-row"
+                     style="display:none;">
+
+                    <span data-i18n="cart.bundleDiscount">
+                        Offre 2 + 1 gratuite
+                    </span>
+
+                    <strong id="sumBundleDiscount">
+                        -0 DA
+                    </strong>
+
+                </div>
+
+
+                <div id="discountRow"
+                     class="summary-row discount-row"
+                     style="display:none;">
+
+                    <span data-i18n="cart.discount">
+                        Remise
+                    </span>
+
+                    <strong id="sumDiscount">
+                        -0 DA
+                    </strong>
+
+                </div>
+
+
+                <div class="promo-box">
+
+                    <input type="text"
+                           id="promoInput"
+                           data-i18n-placeholder="cart.promoPh"
+                           placeholder="Code promo">
+
+                    <button type="button"
+                            id="promoBtn"
+                            data-i18n="cart.promoBtn">
+
+                        Appliquer
+
+                    </button>
+
+                </div>
+
+
+                <div id="promoMsg"
+                     class="promo-msg">
+                </div>
+
+
+                <div class="summary-total">
+
+                    <span data-i18n="cart.total">
+                        Total
+                    </span>
+
+                    <strong id="sumTotal">
+                        0 DA
+                    </strong>
+
+                </div>
+
+
+                <button type="button"
+                        id="checkoutBtn"
+                        class="btn btn-primary checkout-btn"
+                        data-i18n="cart.checkout">
+
+                    Commander
+
+                </button>
+
+
+                <p class="delivery-note"
+                   data-i18n="cart.deliveryNote">
+
+                    Livraison estimée sous 2 à 4 jours
+                    ouvrables selon la wilaya.
+
+                </p>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+</section>
+
+
+<!-- =====================================================
+     DELIVERY
+===================================================== -->
+
+<section id="page-delivery"
+         class="page">
+
+    <div class="page-header">
+
+        <div class="container">
+
+            <span class="eyebrow"
+                  data-i18n="delivery.eyebrow">
+                Expédition
+            </span>
+
+            <h1 data-i18n="delivery.title">
+                Livraison
+            </h1>
+
+            <p data-i18n="delivery.lead">
+                Produits + Livraison − Remise = Total.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <section class="section">
+
+        <div class="container">
+
+            <div class="delivery-grid">
+
+                <div class="delivery-card">
+
+                    <span class="delivery-icon">
+                        🚚
+                    </span>
+
+                    <h3 data-i18n="delivery.c1t">
+                        Livraison standard
+                    </h3>
+
+                    <p data-i18n="delivery.c1d">
+                        500 DA à domicile ou en point relais.
+                    </p>
+
+                </div>
+
+
+                <div class="delivery-card">
+
+                    <span class="delivery-icon">
+                        ✓
+                    </span>
+
+                    <h3 data-i18n="delivery.c2t">
+                        Livraison gratuite
+                    </h3>
+
+                    <p data-i18n="delivery.c2d">
+                        Offerte dès 10 000 DA d'achat.
+                    </p>
+
+                </div>
+
+
+                <div class="delivery-card">
+
+                    <span class="delivery-icon">
+                        ⏱
+                    </span>
+
+                    <h3 data-i18n="delivery.c3t">
+                        Délai
+                    </h3>
+
+                    <p data-i18n="delivery.c3d">
+                        Entre 2 et 4 jours ouvrables.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="delivery-formula">
+
+                <span class="eyebrow"
+                      data-i18n="delivery.calcEyebrow">
+                    Formule de calcul
+                </span>
+
+                <div class="formula">
+
+                    <span data-i18n="delivery.f1">
+                        Produits
+                    </span>
+
+                    <b>+</b>
+
+                    <span data-i18n="delivery.f2">
+                        Livraison
+                    </span>
+
+                    <b>−</b>
+
+                    <span data-i18n="delivery.f3">
+                        Remise
+                    </span>
+
+                    <b>=</b>
+
+                    <strong data-i18n="delivery.f4">
+                        Total
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</section>
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section id="page-contact"
+         class="page">
+
+    <div class="page-header">
+
+        <div class="container">
+
+            <span class="eyebrow"
+                  data-i18n="contact.eyebrow">
+                Une question ?
+            </span>
+
+            <h1 data-i18n="contact.title">
+                Contactez-nous
+            </h1>
+
+        </div>
+
+    </div>
+
+
+    <section class="section">
+
+        <div class="container contact-grid">
+
+            <form id="contactForm"
+                  class="contact-form">
+
+                <div class="field">
+
+                    <label data-i18n="contact.name">
+                        Nom complet
+                    </label>
+
+                    <input type="text"
+                           required>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label data-i18n="contact.email">
+                        Adresse e-mail
+                    </label>
+
+                    <input type="email"
+                           required>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label data-i18n="contact.phone">
+                        Téléphone
+                    </label>
+
+                    <input type="tel"
+                           required>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label data-i18n="contact.message">
+                        Message
+                    </label>
+
+                    <textarea required></textarea>
+
+                </div>
+
+
+                <button type="submit"
+                        class="btn btn-primary"
+                        data-i18n="contact.send">
+
+                    Envoyer le message
+
+                </button>
+
+
+                <p id="formNote"
+                   class="form-note"
+                   data-i18n="contact.sent">
+
+                    Merci — votre message a bien été envoyé.
+
+                </p>
+
+            </form>
+
+
+            <div class="contact-info">
+
+                <div class="contact-block">
+
+                    <span class="contact-label"
+                          data-i18n="contact.addressLabel">
+                        Adresse
+                    </span>
+
+                    <strong>
+                        Skikda, Algérie
+                    </strong>
+
+                </div>
+
+
+                <div class="contact-block">
+
+                    <span class="contact-label"
+                          data-i18n="contact.phoneLabel">
+                        Téléphone
+                    </span>
+
+                    <strong>
+                        +213 555 12 34 56
+                    </strong>
+
+                </div>
+
+
+                <div class="contact-block">
+
+                    <span class="contact-label"
+                          data-i18n="contact.emailLabel">
+                        E-mail
+                    </span>
+
+                    <strong>
+                       Medwear21@gmail.com
+                    </strong>
+
+                </div>
+
+
+                <div class="contact-block">
+
+                    <span class="contact-label"
+                          data-i18n="contact.hoursLabel">
+                        Horaires
+                    </span>
+
+                    <strong data-i18n="contact.hoursVal">
+                        Dim–Jeu · 9h–17h
+                    </strong>
+
+                </div>
+
+
+                <div class="social-block">
+
+                    <span class="contact-label"
+                          data-i18n="contact.followLabel">
+                        Suivez-nous
+                    </span>
+
+                    <div class="socials">
+
+                        <a href="https://www.instagram.com/med___wear">
+                            Instagram
+                        </a>
+
+                        <a href="https://www.facebook.com/share/1Boxyzk4zK/">
+                            Facebook
+                        </a>
+
+                        <a href="#">
+                            TikTok
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</section>
+
+</main>
+
+
+<!-- =====================================================
+     PRODUCT MODAL
+===================================================== -->
+
+<div id="overlay"
+     class="overlay">
+
+    <div class="modal">
+
+        <button type="button"
+                id="modalClose"
+                class="modal-close">
+            ×
+        </button>
+
+
+        <div class="modal-grid">
+
+            <div class="modal-image media-frame">
+
+                <img id="modalImg"
+                     src=""
+                     alt="Produit">
+
+            </div>
+
+
+            <div class="modal-content">
+
+                <span class="eyebrow">
+                    MED WEAR
+                </span>
+
+                <h2 id="modalTitle">
+                    Produit
+                </h2>
+
+                <p id="modalDesc">
+                    Description
+                </p>
+
+                <strong id="modalPrice"
+                        class="modal-price">
+                    0 DA
+                </strong>
+
+
+                <!-- SIZE -->
+
+                <div class="modal-option">
+
+                    <label data-i18n="modal.sizeLabel">
+                        Taille
+                    </label>
+
+                    <div id="modalSizes"
+                         class="size-options">
+                    </div>
+
+                </div>
+
+
+                <!-- LOGO -->
+
+                <div class="modal-option">
+
+                    <label data-i18n="modal.logoLabel">
+                        Logo
+                    </label>
+
+
+                    <div id="modalLogoOptions"
+                         class="logo-options">
+
+                        <label class="logo-choice active">
+
+                            <input type="radio"
+                                   name="logoType"
+                                   value="default"
+                                   checked>
+
+                            <span class="logo-choice-body">
+
+                                <span class="logo-choice-title"
+                                      data-i18n="modal.logoDefault">
+
+                                    Logo MED WEAR par défaut
+
+                                </span>
+
+                                <span class="logo-choice-sub"
+                                      data-i18n="modal.logoDefaultSub">
+
+                                    Brodé en usine, inclus
+
+                                </span>
+
+                            </span>
+
+                        </label>
+
+
+                        <label class="logo-choice">
+
+                            <input type="radio"
+                                   name="logoType"
+                                   value="custom">
+
+                            <span class="logo-choice-body">
+
+                                <span class="logo-choice-title"
+                                      data-i18n="modal.logoCustom">
+
+                                    Logo personnalisé
+
+                                </span>
+
+                                <span class="logo-choice-sub"
+                                      id="modalLogoCustomSub"
+                                      data-i18n="modal.logoCustomSub">
+
+                                    Votre nom brodé — 300 DA
+
+                                </span>
+
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <input type="text"
+                           id="modalCustomText"
+                           class="custom-text-input"
+                           maxlength="20"
+                           data-i18n-placeholder="modal.logoPlaceholder"
+                           placeholder="Nom ou texte à broder (max 20 caractères)"
+                           style="display:none;">
+
+                </div>
+
+
+                <!-- QUANTITY -->
+
+                <div class="modal-option">
+
+                    <label data-i18n="modal.qtyLabel">
+                        Quantité
+                    </label>
+
+                    <div class="quantity">
+
+                        <button type="button"
+                                id="modalQtyMinus">
+                            −
+                        </button>
+
+                        <span id="modalQtyVal">
+                            1
+                        </span>
+
+                        <button type="button"
+                                id="modalQtyPlus">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <button type="button"
+                        id="modalAddBtn"
+                        class="btn btn-primary modal-add"
+                        data-i18n="products.addBtn">
+
+                    Ajouter au panier
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="container footer-grid">
+
+        <div>
+
+            <div class="logo">
+
+                <span class="logo-mark"></span>
+
+                MED WEAR
+
+            </div>
+
+            <p class="footer-about"
+               data-i18n="footer.about">
+
+                Tenues de bloc médicales conçues
+                pour la précision et l'endurance.
+
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h4 data-i18n="footer.navTitle">
+                Navigation
+            </h4>
+
+            <a href="#home"
+               data-nav="home"
+               data-i18n="nav.home">
+                Accueil
+            </a>
+
+            <a href="#products"
+               data-nav="products"
+               data-i18n="nav.products">
+                Produits
+            </a>
+
+            <a href="#cart"
+               data-nav="cart"
+               data-i18n="nav.cart">
+                Panier
+            </a>
+
+            <a href="#contact"
+               data-nav="contact"
+               data-i18n="nav.contact">
+                Contact
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4 data-i18n="footer.contactTitle">
+                Contact
+            </h4>
+
+            <p>
+                <Medwear21@gmail.com
+            </p>
+
+            <p>
+                +213 541 77 42 79
+            </p>
+
+            <p data-i18n="footer.city">
+                Skikda, Algérie
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="container footer-bottom">
+
+        <span>
+            © 2026 MED WEAR
+        </span>
+
+        <span data-i18n="footer.rights">
+            Tous droits réservés
+        </span>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     TOAST
+===================================================== -->
+
+<div class="toast"
+     id="toast">
+
+    <span class="dot"></span>
+
+    <span id="toastText"></span>
+
+</div>
+
+
+<p id="message"></p>
+
+
+<!-- =====================================================
+     EMAILJS
+===================================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<!-- YOUR JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+
+<!-- =====================================================
+     IMAGE FALLBACK
+     
+     This makes the page try several possible filenames.
+===================================================== -->
+
+
+
+</body>
+</html>
